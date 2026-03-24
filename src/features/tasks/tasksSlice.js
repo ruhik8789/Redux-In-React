@@ -1,4 +1,6 @@
-const { createSlice } = require("@reduxjs/toolkit")
+// const { createSlice } = require("@reduxjs/toolkit")
+
+import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
     tasks: [],
@@ -29,3 +31,5 @@ const tasksSlice = createSlice({
     }
 });
 
+export const { addTask, toggleTask, deleteTask, setFilter } = tasksSlice.actions;
+export default tasksSlice.reducer;
